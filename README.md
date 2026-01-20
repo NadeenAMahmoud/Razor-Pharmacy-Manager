@@ -1,4 +1,4 @@
-# PharmaNexus-Core 💊
+# Pharma
 
 A robust, web-based Pharmacy Management System built with **ASP.NET Core Razor Pages**. This application streamlines inventory control, supplier relationships, and customer management, featuring automated batch tracking for expiration dates.
 
