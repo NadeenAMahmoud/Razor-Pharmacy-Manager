@@ -1,0 +1,1 @@
+ALTER TABLE Medicines DROP CONSTRAINT FK_Medicines_Categories_CategoryID;

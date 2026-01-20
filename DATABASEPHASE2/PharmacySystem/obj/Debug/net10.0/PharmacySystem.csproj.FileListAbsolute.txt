@@ -1,0 +1,1165 @@
+E:\database\PharmacySystem\obj\Debug\net10.0\PharmacySystem.csproj.AssemblyReference.cache
+E:\database\PharmacySystem\obj\Debug\net10.0\rpswa.dswa.cache.json
+E:\database\PharmacySystem\obj\Debug\net10.0\PharmacySystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\database\PharmacySystem\obj\Debug\net10.0\PharmacySystem.AssemblyInfoInputs.cache
+E:\database\PharmacySystem\obj\Debug\net10.0\PharmacySystem.AssemblyInfo.cs
+E:\database\PharmacySystem\obj\Debug\net10.0\PharmacySystem.csproj.CoreCompileInputs.cache
+E:\database\PharmacySystem\obj\Debug\net10.0\PharmacySystem.MvcApplicationPartsAssemblyInfo.cache
+E:\database\PharmacySystem\obj\Debug\net10.0\PharmacySystem.RazorAssemblyInfo.cache
+E:\database\PharmacySystem\obj\Debug\net10.0\PharmacySystem.RazorAssemblyInfo.cs
+E:\database\PharmacySystem\bin\Debug\net10.0\appsettings.Development.json
+E:\database\PharmacySystem\bin\Debug\net10.0\appsettings.json
+E:\database\PharmacySystem\bin\Debug\net10.0\PharmacySystem.staticwebassets.runtime.json
+E:\database\PharmacySystem\bin\Debug\net10.0\PharmacySystem.staticwebassets.endpoints.json
+E:\database\PharmacySystem\bin\Debug\net10.0\PharmacySystem.exe
+E:\database\PharmacySystem\bin\Debug\net10.0\PharmacySystem.deps.json
+E:\database\PharmacySystem\bin\Debug\net10.0\PharmacySystem.runtimeconfig.json
+E:\database\PharmacySystem\bin\Debug\net10.0\PharmacySystem.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\PharmacySystem.pdb
+E:\database\PharmacySystem\bin\Debug\net10.0\Azure.Core.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Azure.Identity.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Humanizer.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Mono.TextTemplating.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\Newtonsoft.Json.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.ClientModel.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.CodeDom.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.Composition.Convention.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.Composition.Hosting.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.Composition.Runtime.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.Composition.TypedParts.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.Formats.Nrbf.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.Memory.Data.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.Resources.Extensions.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.Security.Permissions.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\System.Windows.Extensions.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\database\PharmacySystem\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+E:\database\PharmacySystem\obj\Debug\net10.0\rjimswa.dswa.cache.json
+E:\database\PharmacySystem\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+E:\database\PharmacySystem\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+E:\database\PharmacySystem\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+E:\database\PharmacySystem\obj\Debug\net10.0\scopedcss\bundle\PharmacySystem.styles.css
+E:\database\PharmacySystem\obj\Debug\net10.0\scopedcss\projectbundle\PharmacySystem.bundle.scp.css
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\6bfz7z3l3f-{0}-b9sayid5wm-b9sayid5wm.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\3hgu4qn3xy-{0}-61n19gt1b8-61n19gt1b8.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\s87nf4g5xq-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\681d18ffeg-{0}-bqjiyaj88i-bqjiyaj88i.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\zlt0ls4pfg-{0}-c2jlpeoesf-c2jlpeoesf.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\hdnu87rao1-{0}-erw9l3u2r3-erw9l3u2r3.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\l1of013d3d-{0}-aexeepp0ev-aexeepp0ev.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\yotnu4oysc-{0}-d7shbmvgxk-d7shbmvgxk.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\7jrq56wtkb-{0}-ausgxo2sd3-ausgxo2sd3.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\w0ibzmwle5-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\iuhugew8rm-{0}-cosvhxvwiu-cosvhxvwiu.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\xrc0mhbaub-{0}-ub07r2b239-ub07r2b239.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\q3ht70pbjp-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\w9lpdxsgxs-{0}-b7pk76d08c-b7pk76d08c.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\yu70cegy5e-{0}-fsbi9cje9m-fsbi9cje9m.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\twr49otu5q-{0}-rzd6atqjts-rzd6atqjts.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\18un363mk1-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\x1cwk54ygx-{0}-dxx9fxp4il-dxx9fxp4il.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\b33jw3rhlu-{0}-jd9uben2k1-jd9uben2k1.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\irmaub2m0f-{0}-khv3u5hwcm-khv3u5hwcm.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\wew3tvdqjh-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\vko47687d6-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\icj9yv40hl-{0}-c2oey78nd0-c2oey78nd0.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\rzbzbpocet-{0}-tdbxkamptv-tdbxkamptv.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\frsyee3qyt-{0}-j5mq2jizvt-j5mq2jizvt.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\qccuxl6evy-{0}-06098lyss8-06098lyss8.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\bw2ssd8spr-{0}-nvvlpmu67g-nvvlpmu67g.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\e8hq7ltbo8-{0}-s35ty4nyc5-s35ty4nyc5.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\824idx5at4-{0}-pj5nd1wqec-pj5nd1wqec.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\5gqpryx1en-{0}-46ein0sx1k-46ein0sx1k.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\di0lahh1he-{0}-v0zj4ognzu-v0zj4ognzu.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\ohhwwxgryz-{0}-37tfw0ft22-37tfw0ft22.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\fhm750g479-{0}-hrwsygsryq-hrwsygsryq.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\0otrzxw1sq-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\eps2ub3a62-{0}-ft3s53vfgj-ft3s53vfgj.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\wo4ooo2j6v-{0}-6cfz1n2cew-6cfz1n2cew.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\2ork7pa9xi-{0}-6pdc2jztkx-6pdc2jztkx.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\9xwvd4gwc9-{0}-493y06b0oq-493y06b0oq.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\nsj00w0nnu-{0}-iovd86k7lj-iovd86k7lj.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\7rfbjzpaz3-{0}-vr1egmr9el-vr1egmr9el.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\xmdl3on1ph-{0}-kbrnm935zg-kbrnm935zg.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\4tfra0ook1-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\l6pfk6118u-{0}-y7v9cxd14o-y7v9cxd14o.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\x2i0xrs8lz-{0}-notf2xhcfb-notf2xhcfb.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\jxabawxpt7-{0}-h1s4sie4z3-h1s4sie4z3.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\zuws9xv26p-{0}-63fj8s7r0e-63fj8s7r0e.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\cosdmskdd8-{0}-0j3bgjxly4-0j3bgjxly4.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\u0h9za0apb-{0}-47otxtyo56-47otxtyo56.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\hbgxcvasz2-{0}-4v8eqarkd7-4v8eqarkd7.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\5dvgbor05a-{0}-356vix0kms-356vix0kms.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\v3c3r7idia-{0}-83jwlth58m-83jwlth58m.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\bssb3fs7v1-{0}-mrlpezrjn3-mrlpezrjn3.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\mkr52fw1vz-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\4ic2rxj2lb-{0}-ag7o75518u-ag7o75518u.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\4m9azfqqyb-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\dzbu5an1t4-{0}-0i3buxo5is-0i3buxo5is.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\p55uezlpuo-{0}-o1o13a6vjx-o1o13a6vjx.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\v6n3cyd53v-{0}-ttgo8qnofa-ttgo8qnofa.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\otjjzbr2cf-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\6fnkst1hz8-{0}-muycvpuwrr-muycvpuwrr.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\5zlbnge515-{0}-87fc7y1x7t-87fc7y1x7t.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\h0gh1rxsb9-{0}-mlv21k5csn-mlv21k5csn.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\o2debkhkbt-{0}-x7d045gx0p-x7d045gx0p.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\compressed\j184mzowg9-{0}-x7d045gx0p-x7d045gx0p.gz
+E:\database\PharmacySystem\obj\Debug\net10.0\staticwebassets.build.json
+E:\database\PharmacySystem\obj\Debug\net10.0\staticwebassets.build.json.cache
+E:\database\PharmacySystem\obj\Debug\net10.0\staticwebassets.development.json
+E:\database\PharmacySystem\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+E:\database\PharmacySystem\obj\Debug\net10.0\swae.build.ex.cache
+E:\database\PharmacySystem\obj\Debug\net10.0\Pharmacy.8C55EECD.Up2Date
+E:\database\PharmacySystem\obj\Debug\net10.0\PharmacySystem.dll
+E:\database\PharmacySystem\obj\Debug\net10.0\refint\PharmacySystem.dll
+E:\database\PharmacySystem\obj\Debug\net10.0\PharmacySystem.pdb
+E:\database\PharmacySystem\obj\Debug\net10.0\PharmacySystem.genruntimeconfig.cache
+E:\database\PharmacySystem\obj\Debug\net10.0\ref\PharmacySystem.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\appsettings.Development.json
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\appsettings.json
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\PharmacySystem.staticwebassets.endpoints.json
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\PharmacySystem.staticwebassets.runtime.json
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\PharmacySystem.exe
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\PharmacySystem.deps.json
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\PharmacySystem.runtimeconfig.json
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\PharmacySystem.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\PharmacySystem.pdb
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Azure.Core.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Azure.Identity.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Humanizer.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.ClientModel.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.CodeDom.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.Formats.Nrbf.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.Memory.Data.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.Resources.Extensions.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.Security.Permissions.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\System.Windows.Extensions.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\databasephase1\PharmacySystem\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\PharmacySystem.csproj.AssemblyReference.cache
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\PharmacySystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\PharmacySystem.AssemblyInfoInputs.cache
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\PharmacySystem.AssemblyInfo.cs
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\PharmacySystem.csproj.CoreCompileInputs.cache
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\PharmacySystem.MvcApplicationPartsAssemblyInfo.cache
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\PharmacySystem.RazorAssemblyInfo.cache
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\PharmacySystem.RazorAssemblyInfo.cs
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\scopedcss\bundle\PharmacySystem.styles.css
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\scopedcss\projectbundle\PharmacySystem.bundle.scp.css
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\6bfz7z3l3f-{0}-b9sayid5wm-b9sayid5wm.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\3hgu4qn3xy-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\s87nf4g5xq-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\681d18ffeg-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\zlt0ls4pfg-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\hdnu87rao1-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\l1of013d3d-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\yotnu4oysc-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\7jrq56wtkb-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\w0ibzmwle5-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\iuhugew8rm-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\xrc0mhbaub-{0}-ub07r2b239-ub07r2b239.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\q3ht70pbjp-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\w9lpdxsgxs-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\yu70cegy5e-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\twr49otu5q-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\18un363mk1-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\x1cwk54ygx-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\b33jw3rhlu-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\irmaub2m0f-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\wew3tvdqjh-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\vko47687d6-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\icj9yv40hl-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\rzbzbpocet-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\frsyee3qyt-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\qccuxl6evy-{0}-06098lyss8-06098lyss8.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\bw2ssd8spr-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\e8hq7ltbo8-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\824idx5at4-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\5gqpryx1en-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\di0lahh1he-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\ohhwwxgryz-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\fhm750g479-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\0otrzxw1sq-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\eps2ub3a62-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\wo4ooo2j6v-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\2ork7pa9xi-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\9xwvd4gwc9-{0}-493y06b0oq-493y06b0oq.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\nsj00w0nnu-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\7rfbjzpaz3-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\xmdl3on1ph-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\4tfra0ook1-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\l6pfk6118u-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\x2i0xrs8lz-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\jxabawxpt7-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\zuws9xv26p-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\cosdmskdd8-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\u0h9za0apb-{0}-47otxtyo56-47otxtyo56.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\hbgxcvasz2-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\5dvgbor05a-{0}-356vix0kms-356vix0kms.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\v3c3r7idia-{0}-83jwlth58m-83jwlth58m.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\bssb3fs7v1-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\mkr52fw1vz-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\4ic2rxj2lb-{0}-ag7o75518u-ag7o75518u.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\4m9azfqqyb-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\dzbu5an1t4-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\p55uezlpuo-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\v6n3cyd53v-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\otjjzbr2cf-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\6fnkst1hz8-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\5zlbnge515-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\h0gh1rxsb9-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\o2debkhkbt-{0}-x7d045gx0p-x7d045gx0p.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\compressed\j184mzowg9-{0}-x7d045gx0p-x7d045gx0p.gz
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\staticwebassets.build.json
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\staticwebassets.development.json
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\swae.build.ex.cache
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\Pharmacy.8C55EECD.Up2Date
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\PharmacySystem.dll
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\refint\PharmacySystem.dll
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\PharmacySystem.pdb
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\PharmacySystem.genruntimeconfig.cache
+D:\databasephase1\PharmacySystem\obj\Debug\net10.0\ref\PharmacySystem.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\appsettings.Development.json
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\appsettings.json
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.staticwebassets.endpoints.json
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.staticwebassets.runtime.json
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.exe
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.deps.json
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.runtimeconfig.json
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.pdb
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Azure.Core.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Azure.Identity.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Humanizer.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.ClientModel.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.CodeDom.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.Formats.Nrbf.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.Memory.Data.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.Resources.Extensions.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.Security.Permissions.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\System.Windows.Extensions.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\databasephase2\PharmacySystem\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.csproj.AssemblyReference.cache
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.AssemblyInfoInputs.cache
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.AssemblyInfo.cs
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.csproj.CoreCompileInputs.cache
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.MvcApplicationPartsAssemblyInfo.cache
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.RazorAssemblyInfo.cache
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.RazorAssemblyInfo.cs
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\scopedcss\bundle\PharmacySystem.styles.css
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\scopedcss\projectbundle\PharmacySystem.bundle.scp.css
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\6bfz7z3l3f-{0}-b9sayid5wm-b9sayid5wm.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\3hgu4qn3xy-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\s87nf4g5xq-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\681d18ffeg-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\zlt0ls4pfg-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\hdnu87rao1-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\l1of013d3d-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\yotnu4oysc-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\7jrq56wtkb-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\w0ibzmwle5-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\iuhugew8rm-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\xrc0mhbaub-{0}-ub07r2b239-ub07r2b239.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\q3ht70pbjp-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\w9lpdxsgxs-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\yu70cegy5e-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\twr49otu5q-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\18un363mk1-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\x1cwk54ygx-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\b33jw3rhlu-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\irmaub2m0f-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\wew3tvdqjh-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\vko47687d6-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\icj9yv40hl-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\rzbzbpocet-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\frsyee3qyt-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\qccuxl6evy-{0}-06098lyss8-06098lyss8.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\bw2ssd8spr-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\e8hq7ltbo8-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\824idx5at4-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\5gqpryx1en-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\di0lahh1he-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\ohhwwxgryz-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\fhm750g479-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\0otrzxw1sq-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\eps2ub3a62-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\wo4ooo2j6v-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\2ork7pa9xi-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\9xwvd4gwc9-{0}-493y06b0oq-493y06b0oq.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\nsj00w0nnu-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\7rfbjzpaz3-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\xmdl3on1ph-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\4tfra0ook1-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\l6pfk6118u-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\x2i0xrs8lz-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\jxabawxpt7-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\zuws9xv26p-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\cosdmskdd8-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\u0h9za0apb-{0}-47otxtyo56-47otxtyo56.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\hbgxcvasz2-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\5dvgbor05a-{0}-356vix0kms-356vix0kms.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\v3c3r7idia-{0}-83jwlth58m-83jwlth58m.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\bssb3fs7v1-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\mkr52fw1vz-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\4ic2rxj2lb-{0}-ag7o75518u-ag7o75518u.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\4m9azfqqyb-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\dzbu5an1t4-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\p55uezlpuo-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\v6n3cyd53v-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\otjjzbr2cf-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\6fnkst1hz8-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\5zlbnge515-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\h0gh1rxsb9-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\o2debkhkbt-{0}-x7d045gx0p-x7d045gx0p.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\compressed\j184mzowg9-{0}-x7d045gx0p-x7d045gx0p.gz
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\staticwebassets.build.json
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\staticwebassets.development.json
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\swae.build.ex.cache
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\Pharmacy.8C55EECD.Up2Date
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.dll
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\refint\PharmacySystem.dll
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.pdb
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.genruntimeconfig.cache
+D:\databasephase2\PharmacySystem\obj\Debug\net10.0\ref\PharmacySystem.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\appsettings.Development.json
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\appsettings.json
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.staticwebassets.runtime.json
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.staticwebassets.endpoints.json
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.exe
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.deps.json
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.runtimeconfig.json
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.pdb
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Azure.Core.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Azure.Identity.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Humanizer.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Mono.TextTemplating.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Newtonsoft.Json.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.ClientModel.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.CodeDom.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Composition.Convention.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Composition.Hosting.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Composition.Runtime.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Composition.TypedParts.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Formats.Nrbf.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Memory.Data.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Resources.Extensions.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Security.Permissions.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Windows.Extensions.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.csproj.AssemblyReference.cache
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\rpswa.dswa.cache.json
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.AssemblyInfoInputs.cache
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.AssemblyInfo.cs
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.csproj.CoreCompileInputs.cache
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.MvcApplicationPartsAssemblyInfo.cache
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.RazorAssemblyInfo.cache
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.RazorAssemblyInfo.cs
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\rjimswa.dswa.cache.json
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\scopedcss\bundle\PharmacySystem.styles.css
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\scopedcss\projectbundle\PharmacySystem.bundle.scp.css
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\6bfz7z3l3f-{0}-b9sayid5wm-b9sayid5wm.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\3hgu4qn3xy-{0}-61n19gt1b8-61n19gt1b8.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\s87nf4g5xq-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\681d18ffeg-{0}-bqjiyaj88i-bqjiyaj88i.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\zlt0ls4pfg-{0}-c2jlpeoesf-c2jlpeoesf.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\hdnu87rao1-{0}-erw9l3u2r3-erw9l3u2r3.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\l1of013d3d-{0}-aexeepp0ev-aexeepp0ev.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\yotnu4oysc-{0}-d7shbmvgxk-d7shbmvgxk.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\7jrq56wtkb-{0}-ausgxo2sd3-ausgxo2sd3.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\w0ibzmwle5-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\iuhugew8rm-{0}-cosvhxvwiu-cosvhxvwiu.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\xrc0mhbaub-{0}-ub07r2b239-ub07r2b239.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\q3ht70pbjp-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\w9lpdxsgxs-{0}-b7pk76d08c-b7pk76d08c.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\yu70cegy5e-{0}-fsbi9cje9m-fsbi9cje9m.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\twr49otu5q-{0}-rzd6atqjts-rzd6atqjts.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\18un363mk1-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\x1cwk54ygx-{0}-dxx9fxp4il-dxx9fxp4il.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\b33jw3rhlu-{0}-jd9uben2k1-jd9uben2k1.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\irmaub2m0f-{0}-khv3u5hwcm-khv3u5hwcm.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\wew3tvdqjh-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\vko47687d6-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\icj9yv40hl-{0}-c2oey78nd0-c2oey78nd0.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\rzbzbpocet-{0}-tdbxkamptv-tdbxkamptv.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\frsyee3qyt-{0}-j5mq2jizvt-j5mq2jizvt.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\qccuxl6evy-{0}-06098lyss8-06098lyss8.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\bw2ssd8spr-{0}-nvvlpmu67g-nvvlpmu67g.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\e8hq7ltbo8-{0}-s35ty4nyc5-s35ty4nyc5.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\824idx5at4-{0}-pj5nd1wqec-pj5nd1wqec.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\5gqpryx1en-{0}-46ein0sx1k-46ein0sx1k.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\di0lahh1he-{0}-v0zj4ognzu-v0zj4ognzu.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\ohhwwxgryz-{0}-37tfw0ft22-37tfw0ft22.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\fhm750g479-{0}-hrwsygsryq-hrwsygsryq.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\0otrzxw1sq-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\eps2ub3a62-{0}-ft3s53vfgj-ft3s53vfgj.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\wo4ooo2j6v-{0}-6cfz1n2cew-6cfz1n2cew.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\2ork7pa9xi-{0}-6pdc2jztkx-6pdc2jztkx.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\9xwvd4gwc9-{0}-493y06b0oq-493y06b0oq.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\nsj00w0nnu-{0}-iovd86k7lj-iovd86k7lj.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\7rfbjzpaz3-{0}-vr1egmr9el-vr1egmr9el.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\xmdl3on1ph-{0}-kbrnm935zg-kbrnm935zg.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\4tfra0ook1-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\l6pfk6118u-{0}-y7v9cxd14o-y7v9cxd14o.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\x2i0xrs8lz-{0}-notf2xhcfb-notf2xhcfb.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\jxabawxpt7-{0}-h1s4sie4z3-h1s4sie4z3.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\zuws9xv26p-{0}-63fj8s7r0e-63fj8s7r0e.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\cosdmskdd8-{0}-0j3bgjxly4-0j3bgjxly4.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\u0h9za0apb-{0}-47otxtyo56-47otxtyo56.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\hbgxcvasz2-{0}-4v8eqarkd7-4v8eqarkd7.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\5dvgbor05a-{0}-356vix0kms-356vix0kms.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\v3c3r7idia-{0}-83jwlth58m-83jwlth58m.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\bssb3fs7v1-{0}-mrlpezrjn3-mrlpezrjn3.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\mkr52fw1vz-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\4ic2rxj2lb-{0}-ag7o75518u-ag7o75518u.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\4m9azfqqyb-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\dzbu5an1t4-{0}-0i3buxo5is-0i3buxo5is.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\p55uezlpuo-{0}-o1o13a6vjx-o1o13a6vjx.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\v6n3cyd53v-{0}-ttgo8qnofa-ttgo8qnofa.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\otjjzbr2cf-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\6fnkst1hz8-{0}-muycvpuwrr-muycvpuwrr.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\5zlbnge515-{0}-87fc7y1x7t-87fc7y1x7t.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\h0gh1rxsb9-{0}-mlv21k5csn-mlv21k5csn.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\o2debkhkbt-{0}-x7d045gx0p-x7d045gx0p.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\j184mzowg9-{0}-x7d045gx0p-x7d045gx0p.gz
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\staticwebassets.build.json
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\staticwebassets.build.json.cache
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\staticwebassets.development.json
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\swae.build.ex.cache
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\Pharmacy.8C55EECD.Up2Date
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\refint\PharmacySystem.dll
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.pdb
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.genruntimeconfig.cache
+E:\DATABASEPHASE2 final\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\ref\PharmacySystem.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\appsettings.Development.json
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\appsettings.json
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.staticwebassets.endpoints.json
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.staticwebassets.runtime.json
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.exe
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.deps.json
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.runtimeconfig.json
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\PharmacySystem.pdb
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Azure.Core.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Azure.Identity.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Humanizer.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Mono.TextTemplating.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\Newtonsoft.Json.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.ClientModel.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.CodeDom.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Composition.Convention.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Composition.Hosting.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Composition.Runtime.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Composition.TypedParts.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Formats.Nrbf.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Memory.Data.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Resources.Extensions.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Security.Permissions.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\System.Windows.Extensions.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.csproj.AssemblyReference.cache
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\rpswa.dswa.cache.json
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.AssemblyInfoInputs.cache
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.AssemblyInfo.cs
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.csproj.CoreCompileInputs.cache
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.MvcApplicationPartsAssemblyInfo.cache
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.RazorAssemblyInfo.cache
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.RazorAssemblyInfo.cs
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\rjimswa.dswa.cache.json
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\scopedcss\bundle\PharmacySystem.styles.css
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\scopedcss\projectbundle\PharmacySystem.bundle.scp.css
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\6bfz7z3l3f-{0}-b9sayid5wm-b9sayid5wm.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\3hgu4qn3xy-{0}-61n19gt1b8-61n19gt1b8.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\s87nf4g5xq-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\681d18ffeg-{0}-bqjiyaj88i-bqjiyaj88i.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\zlt0ls4pfg-{0}-c2jlpeoesf-c2jlpeoesf.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\hdnu87rao1-{0}-erw9l3u2r3-erw9l3u2r3.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\l1of013d3d-{0}-aexeepp0ev-aexeepp0ev.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\yotnu4oysc-{0}-d7shbmvgxk-d7shbmvgxk.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\7jrq56wtkb-{0}-ausgxo2sd3-ausgxo2sd3.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\w0ibzmwle5-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\iuhugew8rm-{0}-cosvhxvwiu-cosvhxvwiu.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\xrc0mhbaub-{0}-ub07r2b239-ub07r2b239.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\q3ht70pbjp-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\w9lpdxsgxs-{0}-b7pk76d08c-b7pk76d08c.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\yu70cegy5e-{0}-fsbi9cje9m-fsbi9cje9m.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\twr49otu5q-{0}-rzd6atqjts-rzd6atqjts.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\18un363mk1-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\x1cwk54ygx-{0}-dxx9fxp4il-dxx9fxp4il.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\b33jw3rhlu-{0}-jd9uben2k1-jd9uben2k1.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\irmaub2m0f-{0}-khv3u5hwcm-khv3u5hwcm.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\wew3tvdqjh-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\vko47687d6-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\icj9yv40hl-{0}-c2oey78nd0-c2oey78nd0.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\rzbzbpocet-{0}-tdbxkamptv-tdbxkamptv.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\frsyee3qyt-{0}-j5mq2jizvt-j5mq2jizvt.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\qccuxl6evy-{0}-06098lyss8-06098lyss8.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\bw2ssd8spr-{0}-nvvlpmu67g-nvvlpmu67g.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\e8hq7ltbo8-{0}-s35ty4nyc5-s35ty4nyc5.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\824idx5at4-{0}-pj5nd1wqec-pj5nd1wqec.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\5gqpryx1en-{0}-46ein0sx1k-46ein0sx1k.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\di0lahh1he-{0}-v0zj4ognzu-v0zj4ognzu.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\ohhwwxgryz-{0}-37tfw0ft22-37tfw0ft22.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\fhm750g479-{0}-hrwsygsryq-hrwsygsryq.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\0otrzxw1sq-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\eps2ub3a62-{0}-ft3s53vfgj-ft3s53vfgj.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\wo4ooo2j6v-{0}-6cfz1n2cew-6cfz1n2cew.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\2ork7pa9xi-{0}-6pdc2jztkx-6pdc2jztkx.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\9xwvd4gwc9-{0}-493y06b0oq-493y06b0oq.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\nsj00w0nnu-{0}-iovd86k7lj-iovd86k7lj.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\7rfbjzpaz3-{0}-vr1egmr9el-vr1egmr9el.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\xmdl3on1ph-{0}-kbrnm935zg-kbrnm935zg.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\4tfra0ook1-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\l6pfk6118u-{0}-y7v9cxd14o-y7v9cxd14o.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\x2i0xrs8lz-{0}-notf2xhcfb-notf2xhcfb.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\jxabawxpt7-{0}-h1s4sie4z3-h1s4sie4z3.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\zuws9xv26p-{0}-63fj8s7r0e-63fj8s7r0e.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\cosdmskdd8-{0}-0j3bgjxly4-0j3bgjxly4.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\u0h9za0apb-{0}-47otxtyo56-47otxtyo56.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\hbgxcvasz2-{0}-4v8eqarkd7-4v8eqarkd7.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\5dvgbor05a-{0}-356vix0kms-356vix0kms.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\v3c3r7idia-{0}-83jwlth58m-83jwlth58m.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\bssb3fs7v1-{0}-mrlpezrjn3-mrlpezrjn3.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\mkr52fw1vz-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\4ic2rxj2lb-{0}-ag7o75518u-ag7o75518u.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\4m9azfqqyb-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\dzbu5an1t4-{0}-0i3buxo5is-0i3buxo5is.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\p55uezlpuo-{0}-o1o13a6vjx-o1o13a6vjx.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\v6n3cyd53v-{0}-ttgo8qnofa-ttgo8qnofa.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\otjjzbr2cf-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\6fnkst1hz8-{0}-muycvpuwrr-muycvpuwrr.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\5zlbnge515-{0}-87fc7y1x7t-87fc7y1x7t.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\h0gh1rxsb9-{0}-mlv21k5csn-mlv21k5csn.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\o2debkhkbt-{0}-x7d045gx0p-x7d045gx0p.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\compressed\j184mzowg9-{0}-x7d045gx0p-x7d045gx0p.gz
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\staticwebassets.build.json
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\staticwebassets.build.json.cache
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\staticwebassets.development.json
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\swae.build.ex.cache
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\Pharmacy.8C55EECD.Up2Date
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\refint\PharmacySystem.dll
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.pdb
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\PharmacySystem.genruntimeconfig.cache
+E:\Razor-Pharmacy-Manager\DATABASEPHASE2\PharmacySystem\obj\Debug\net10.0\ref\PharmacySystem.dll
