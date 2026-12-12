@@ -1,4 +1,4 @@
-# Pharma
+# Razor Pharmacy Manager
 
 A robust, web-based Pharmacy Management System built with **ASP.NET Core Razor Pages**. This application streamlines inventory control, supplier relationships, and customer management, featuring automated batch tracking for expiration dates.
 
@@ -19,27 +19,22 @@ A robust, web-based Pharmacy Management System built with **ASP.NET Core Razor P
 
 ## Technical Stack
 
-* **Framework:** ASP.NET Core 6.0+ (Razor Pages)
+* **Framework:** ASP.NET Core on .NET 10 (Razor Pages)
 * **ORM:** Entity Framework Core
 * **Database:** SQL Server (LocalDB)
 * **Frontend:** HTML5, CSS3, Bootstrap 5
 * **Architecture:** Page Model (MVVM pattern adaptation for Razor Pages)
 
-## Screenshots
+## Data model
 
-| Dashboard | Inventory Batches |
-|:---:|:---:|
-| *[Insert your screenshot of Home Page here]* | *[Insert your screenshot of Batch List here]* |
-
-| Add Supplier | Customer List |
-|:---:|:---:|
-| *[Insert your screenshot of Add Supplier here]* | *[Insert your screenshot of Customer List here]* |
+Entity Framework Core code-first models (`Models/`) with migrations for medicines, suppliers, customers and stock batches (`Migrations/`).
 
 ## Getting Started
 
 1.  **Clone the repository**
     ```bash
-    git clone [https://github.com/NadeenMahmoud-DSAI/PharmaNexus-Core.git](https://github.com/NadeenMahmoud-DSAI/PharmaNexus-Core.git)
+    git clone https://github.com/NadeenMahmoud-DSAI/Razor-Pharmacy-Manager.git
+    cd Razor-Pharmacy-Manager/DATABASEPHASE2/PharmacySystem
     ```
 2.  **Update Database**
     Ensure you have SQL Server installed. Run the migrations to set up the schema:
